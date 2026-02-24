@@ -1,2 +1,5 @@
 msgid "First message."
 msgstr ""
+
+msgstr "Third message."
+msgstr ""
